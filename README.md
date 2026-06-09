@@ -67,8 +67,7 @@ javac -d out src/main/java/com/metanobr/security/AesGcmCipher.java \
 java -cp out com.metanobr.security.CryptoDemo
 ```
 
-Saída esperada (resumo): a nota original é cifrada, mostra-se o valor que vai para o banco, decifra-se de volta, comprova-se que duas cifragens do mesmo texto são diferentes (IV aleatório) e que adulterar a cifra é detectado e bloqueado pelo modo GCM. A evidência completa está em `evidencia_terminal.png`.
-
+Saída esperada (resumo): a nota original é cifrada, mostra-se o valor que vai para o banco, decifra-se de volta, comprova-se que duas cifragens do mesmo texto são diferentes (IV aleatório) e que adulterar a cifra é detectado e bloqueado pelo modo GCM.
 ## 5. Conexão com os ODS
 
 - **ODS 13 — Ação Climática:** dados confiáveis para orientar a redução de emissões.
